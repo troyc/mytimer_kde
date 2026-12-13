@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "com.me.mealtimer",
+        "Name": "Meal Timer",
+        "Description": "Time since you last ate. Turns bold red after 6 hours.",
+        "Icon": "chronometer",
+        "Category": "Utilities",
+        "Version": "1.0",
+        "License": "GPL-2.0+"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

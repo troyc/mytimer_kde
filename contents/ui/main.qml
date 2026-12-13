@@ -28,9 +28,9 @@ PlasmoidItem {
     preferredRepresentation: fullRepresentation
     activationTogglesExpanded: false   // the hotkey restarts the timer instead
 
-    toolTipMainText: "Meal Timer"
+    toolTipMainText: "mytimer"
     toolTipSubText: running
-        ? "Last meal at " + formatClock(startTime)
+        ? "Started at " + formatClock(startTime)
           + " (" + formatLong(elapsed) + " ago)"
           + "\n" + formatShort(overdueMinutes * minute) + " " + (overdue ? "was" : "will be") + " at " + formatClock(dueTime)
           + "\nClick or Meta+Z to restart · scroll to adjust ±5 min"

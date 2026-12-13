@@ -151,7 +151,7 @@ PlasmoidItem {
                 text: root.running ? root.formatShort(root.elapsed) : "–:––"
                 font.bold: root.overdue
                 color: root.overdue ? "#e00000"
-                     : root.running ? Kirigami.Theme.textColor
+                     : root.running ? Kirigami.Theme.positiveTextColor
                      : Kirigami.Theme.disabledTextColor
             }
 
